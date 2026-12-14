@@ -14,6 +14,8 @@ There is a free allowance for testing and small apps. If your usage stays inside
 
 You can check your account status and invoices at [my.kodular.io/monetize](https://my.kodular.io/monetize).
 
+To check your usage, open [my.kodular.io/monetize](https://my.kodular.io/monetize) and look at the usage reports there. The reports break events down by month, event type and country tier, so you can see whether this month stays inside the free allowance or runs into a payable invoice. Check the report before you release a change that adds a new ad slot, because a new placement starts recording events as soon as the build reaches users.
+
 ## When the build stops
 
 If something is wrong with your Monetize status, the build stops with a dialog instead of exporting. The dialog tells you which problem it is:

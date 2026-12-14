@@ -66,9 +66,22 @@ If you have connected your companion and testing using it, then now the change s
 
 **Step 4**  Click the `Export` menu in the top bar, then choose **Android App (.apk)**. The menu also offers **Android App Bundle (.aab)** for Google Play.
 
-**Step 5** Wait for the build to finish. Download the APK file, transfer it to an Android device, and install it. You now have your own app on the device!
+**Step 5** Wait for the build to finish. Download the APK file. That download is your app.
 
-For Google Play, see [Publishing your app](publishing.md).
+## Installing the APK on a phone
+
+1. Copy the APK file to an Android phone, by cable, chat, or cloud drive. If you downloaded it on the phone itself, it is already there.
+2. Open the file on the phone. Android asks once if installs from this source are allowed. Allow it.
+3. Tap **Install** and wait for the confirmation.
+4. Open the app from the launcher. The button shows your `Hello World!` text.
+
+If the phone blocks the install, open the phone settings for browser or file installs and allow installs from that source, then open the APK file again.
+
+## Next steps
+
+* For Google Play, see [Publishing your app](publishing.md) for the app bundle and upload steps.
+* To test changes faster while you build, see [Live Development](live-development/index.md) and connect the Companion.
+* To understand components and blocks before you go further, read [Understanding Kodular](index.md).
 
 
 !!! success "Yay!"

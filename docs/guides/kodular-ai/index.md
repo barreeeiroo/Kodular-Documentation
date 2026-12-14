@@ -13,6 +13,12 @@ The Kodular AI panel open in the Designer.
 
 You pick the mode with the selector at the bottom of the panel.
 
+| Mode | Changes your project? | Needs approval? | Best for |
+|---|---|---|---|
+| Advise | No, it only reads and answers | Not applicable | Understanding a component, a block, or an error |
+| Edit | Yes, it adds and changes components and blocks | Only in Manual approve. With Allow all edits, changes apply at once | Building or fixing one screen |
+| Plan | Yes, after you approve the plan | Yes, you approve or edit the plan first | Features that span several screens |
+
 **Advise Mode**
 Ask questions and get explanations. It reads your project and answers, but it does not change anything. Use this when you want to understand a component, a block, or an error.
 
@@ -21,6 +27,28 @@ Describe a change and it builds the screen, adds components, sets properties, an
 
 **Plan Mode**
 For work that spans several screens. It asks you questions first, then shows you a plan to approve before anything is built. Plan Mode needs the Max plan.
+
+## Three useful first requests
+
+Copy one of these into the panel. Each one shows what the mode is good at.
+
+**Advise.** Ask about something you already built:
+
+> What does the Title property of Screen1 control, and where does it show up in the app?
+
+Expect a plain answer that names the property and where the user sees it. Nothing in your project changes.
+
+**Edit.** Ask for one small, visible change on the screen you are editing:
+
+> On Screen1, add a red Button with the text "Start quiz" below the title Label. When the user taps it, open the Quiz screen.
+
+Expect a Proposed Changes card. Open **Show blocks**, check the tap behaviour, then click **Apply**. See [Build a screen with Kodular AI](build-a-screen.md) for a full worked example.
+
+**Plan.** Ask for a feature that touches more than one screen:
+
+> I want a quiz app. A Home screen with a Start button, a Quiz screen that asks one question at a time with four answer buttons, and a Result screen that shows the score. Plan this before building anything.
+
+Expect questions first (where do questions come from, how is the score counted), then a plan card with **Approve**, **Edit and Approve**, **Reject**, and **Save**. Nothing is built until you approve. Plan Mode needs the Max plan.
 
 ## What Kodular AI can do
 

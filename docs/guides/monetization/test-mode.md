@@ -23,6 +23,16 @@ In the Companion, test ads are served for most networks no matter what your sett
 
 For In App Billing, the Test Mode property swaps any product ID for Google's test product `android.test.purchased`, so the full purchase flow works in testing.
 
+## Symptom to cause
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| No fill at all, in a built APK | The App ID field for that network is empty in Project settings, or the Ad Unit ID on the component is empty | Fill the App ID field for the network, then paste the ad unit ID on the component. See [Ad network settings in Project settings](project-settings.md). |
+| Runtime error right after Load Ad on a native layout | A required picker is still on None, so the ad has an asset with no wired view | Wire every required picker for that network. See [Native ads](native-ads.md). |
+| Ads show, but earnings stay at zero after release | Demo ad unit IDs in a release build, or a fallback demo App ID earning for the wrong app (empty Start.io App ID or empty Unity Game ID) | Replace demo IDs with your real ad unit IDs, and fill the Start.io App ID or Unity Game ID field with your own value before release. |
+| Tapjoy offerwall is blank in the Companion | Expected. Tapjoy has no test ads, and Test Mode blocks the offerwall on purpose. The Companion blocks it too | Leave Test Mode off, register your test phone in the Tapjoy dashboard, and test in a built APK. See [Offerwalls](offerwalls.md). |
+| Pangle fails with SDK error 40060 | The Pangle App ID in Project settings is not a registered App ID, or Test Mode is on with a real App ID in the field | For testing, put the test App ID `8025677` in the field with Test Mode on. For release, put your real registered App ID in the field with Test Mode off. See [Offerwalls](offerwalls.md). |
+
 ## No ads showing
 
 Work through this list in order:

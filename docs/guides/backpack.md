@@ -19,3 +19,14 @@ Click a highlighted block in the flyout to paste it straight in. Click empty wor
 ## Right click menus
 
 You can also right click a block in the workspace, or right click the empty workspace, to open Backpack entries in the menu. Right clicking a block inside the Backpack flyout opens its Backpack entries too.
+
+## Worked example: reuse a login handler
+
+You built a login button handler in one project. A second project needs the same handler.
+
+1. Open the first project in the Blocks editor. Drag the button Click handler blocks onto the backpack icon, top right. The handler is copied, not moved.
+2. Close that project and open the second project.
+3. Click the backpack icon. The flyout shows the handler you saved.
+4. Drag the handler out of the flyout into the workspace.
+
+The blocks paste as they were. If the handler references components with different names in the second project, rename the components there first, or fix the block references after pasting.
