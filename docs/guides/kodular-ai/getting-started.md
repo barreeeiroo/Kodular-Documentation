@@ -13,7 +13,16 @@ This page walks you through the panel step by step: open it, pick a mode, point 
 The message box, the mode selector, and Send, at the bottom of the panel.
 {: .img-caption }
 
-You can keep the panel open while you work in the Designer. Drag it by its title bar to move it, and drag a corner to resize it. Click **Minimize** if it gets in the way, and **Close** when you are done.
+You can keep the panel open while you work in the Designer.
+
+### Move, resize, or minimize the panel
+
+- **Move it:** drag the header, the row with the conversation title. The panel slides left or right along the bottom of the window. It cannot move up or down.
+- **Resize it:** drag the top edge to make it taller or shorter. Drag the left or right edge to make it wider or narrower. The edges have no visible handle, but the mouse pointer changes shape when you reach one. There are no corner handles, and the panel stops at a minimum size.
+- **Minimize it:** click **Minimize** in the header. The panel shrinks to a bar at the bottom of the window that shows the conversation title. AI keeps working while it is minimized, so a reply that is already on its way keeps arriving. Click the bar, or its **Maximize** button, to open the panel again at its previous size. The **X** on the bar closes the panel completely.
+- **Close it:** click **Close** in the header when you are done.
+
+The panel remembers where you left it and how big you made it, so it opens the same way next time. The **Ask AI** button in the toolbar also closes the panel when it is open, even as a bar. Click it again to reopen it at full size.
 
 ## Step 2: pick a mode
 
